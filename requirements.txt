@@ -1,0 +1,11 @@
+torch>=2.1
+vocos
+numba
+soundfile
+numpy
+# training / evaluation only:
+librosa
+datasets
+jiwer
+transformers
+matplotlib
